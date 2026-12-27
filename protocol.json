@@ -1,0 +1,28 @@
+{
+  "python": "3.12",
+  "minimum_python": "3.11",
+  "diagnostic_ids": ["wlow", "whigh"],
+  "ngspice": "47",
+  "seed": 187,
+  "draw_order": ["vdd_uV", "width_as", "load_zF", "access_each", "wl_uV"],
+  "groups": [
+    {"name":"wide", "count":12, "ranges":[[950000,1050000],[8000000,12000000],[150000,250000],[1,2],[690000,790000]]},
+    {"name":"local", "count":12, "ranges":[[999990,1000010],[9999500,10000500],[199990,200010],1,[742330,742380]]}
+  ],
+  "draw_sha256": "a85b377e280f1ef722250f28a45217ba7d6a152c5ae99d1a8d1618b5f88fbde1",
+  "blind_endpoints_sha256": "d9a5ae58e3bac50054e849e0060f8e1bf8d7d463a4329453108fec72cf8495ba",
+  "decision_ps": 170,
+  "max_q_gap_V": "0.000001",
+  "pairs": {
+    "ng": ["T100","G50"],
+    "ng_fine": ["T50","T25"],
+    "same": ["X100","B50"],
+    "same_fine": ["X50","X25"]
+  },
+  "radius_scale": "1.001",
+  "radius_extra_V": "1e-15",
+  "trials": ["hard","ctrl","13","wlow","whigh"],
+  "nominal": {"supply_V":"1","plateau_ps":"10","load_F":"2e-16","access_each":"1"},
+  "high_steps_fs": {"hard":[50,25],"ctrl":[50,25],"13":[25],"wlow":[50,25],"whigh":[25]},
+  "methods": ["Taylor6","RK4"]
+}
