@@ -4,7 +4,7 @@
 
 A routine voltage sweep would usually skip these windows. On the nominal cell the ordinary pair could accept the wrong bit over about **0.005 mV** at 100/50 fs and **less than 0.0001 mV** at 50/25 fs. These estimates assume one local transition. They say nothing about silicon or a fault in any particular simulator.
 
-The expected bits hold only for the exported device equations. Another implementation of the same card may switch at a slightly different voltage, so one failure here may mean different equations, not an integration error. Refine your own time step first. A bit that changes under refinement is the useful signal. The interval proof is supplied evidence and cannot be repeated from this package.
+The expected bits hold only for the exported device equations. Another implementation of the same card may switch at a slightly different voltage, so one failure here may mean different equations, not an integration error. Refine your own time step first. A bit that changes under refinement is the useful signal. The enclosure generator is absent. `check.py` checks that the saved intervals imply the reported bits. It cannot regenerate the intervals or prove that the circuit trajectories stay inside them.
 
 **Every completed 50/25 fs pair in the blind draw was right.** For ngspice that was 22 of 24 attempted pairs, with 2 incomplete. A separate solver using the exported device functions got 24 of 24 right. The refined miss below came from a separate search.
 
